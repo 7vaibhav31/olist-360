@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Olist Banner](Power%20BI%20Dashboard/DASHBOARD_1.jpg)
+![Olist Banner](Power%20BI%20Dashboard/1_Executive_Overview.jpg)
 
 [![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
@@ -199,7 +199,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 1 — Executive Overview
 > **High-level KPIs and macro trends**
 
-![Executive Overview](Power%20BI%20Dashboard/DASHBOARD_1.jpg)
+![Executive Overview](Power%20BI%20Dashboard/1_Executive_Overview.jpg)
 
 | KPI | Value |
 |-----|-------|
@@ -218,7 +218,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 2 — Sales Trend Analysis
 > **Year-over-year comparison with rolling 30-day revenue and category × month matrix**
 
-![Sales Trend](Power%20BI%20Dashboard/Sales_Trend_2.jpg)
+![Sales Trend](Power%20BI%20Dashboard/2_Sales_Trend.jpg)
 
 **Highlights:**
 - Rolling 30-day revenue peaked at **R$ 720.68K** (Sep 2018 target: 145.00)
@@ -231,7 +231,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 3 — Category & Product Analysis
 > **Deep dive into product categories by rating, revenue share, and AOV**
 
-![Category & Product](Power%20BI%20Dashboard/Category%20%26%20Product_3.jpg)
+![Category & Product](Power%20BI%20Dashboard/3_Category_Product.jpg)
 
 **Highlights:**
 - **Treemap** showing category revenue share — `health_beauty`, `watches_gifts`, `bed_bath_table` dominate
@@ -244,7 +244,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 4 — Customer Geographic Analysis
 > **State and city-level customer revenue breakdown**
 
-![Customer Analysis](Power%20BI%20Dashboard/customer_4.jpg)
+![Customer Analysis](Power%20BI%20Dashboard/4_Customer_Geographic.jpg)
 
 **Highlights:**
 - **São Paulo (SP)** dominates with R$ 5.4M revenue
@@ -257,7 +257,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 5 — Delivery & Logistics
 > **Late order analysis and delivery performance across states and categories**
 
-![Delivery & Logistics](Power%20BI%20Dashboard/Delivery%20%26%20Logistic_5.jpg)
+![Delivery & Logistics](Power%20BI%20Dashboard/5_Delivery_Logistics.jpg)
 
 **Highlights:**
 - **6,534 late orders** out of ~99K — a 6.77% late rate
@@ -272,7 +272,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 6 — Reviews & Customer Satisfaction
 > **Sentiment analysis and rating distribution across delivery performance and categories**
 
-![Reviews](Power%20BI%20Dashboard/6.jpg)
+![Reviews](Power%20BI%20Dashboard/6_Reviews_Satisfaction.jpg)
 
 **Highlights:**
 - ✅ **Positive Reviews (4–5 stars):** 75.48% · 75.94K orders
@@ -287,7 +287,7 @@ Builds **5 analytical views** for Power BI consumption:
 ### Dashboard 7 — Payment Analysis
 > **Payment type preferences, trends, and installment behavior**
 
-![Payment Analysis](Power%20BI%20Dashboard/Payment_7.jpg)
+![Payment Analysis](Power%20BI%20Dashboard/7_Payment_Analysis.jpg)
 
 **Highlights:**
 - 💳 **Credit Card dominates** — R$ 15.59M (vs Boleto R$ 4.06M, Voucher R$ 0.41M, Debit R$ 0.25M)
@@ -365,13 +365,13 @@ olist-ecommerce-analytics/
 │   └── view.sql                        ← Views: 5 BI-ready analytical views
 │
 ├── 📸 Power BI Dashboard/
-│   ├── DASHBOARD_1.jpg                 ← Executive Overview
-│   ├── Sales_Trend_2.jpg               ← Sales Trend Analysis
-│   ├── Category & Product_3.jpg        ← Category & Product Analysis
-│   ├── customer_4.jpg                  ← Customer Geographic Analysis
-│   ├── Delivery & Logistic_5.jpg       ← Delivery & Logistics
-│   ├── 6.jpg                           ← Reviews & Satisfaction
-│   └── Payment_7.jpg                   ← Payment Analysis
+│   ├── 1_Executive_Overview.jpg        ← Executive Overview
+│   ├── 2_Sales_Trend.jpg               ← Sales Trend Analysis
+│   ├── 3_Category_Product.jpg          ← Category & Product Analysis
+│   ├── 4_Customer_Geographic.jpg       ← Customer Geographic Analysis
+│   ├── 5_Delivery_Logistics.jpg        ← Delivery & Logistics
+│   ├── 6_Reviews_Satisfaction.jpg      ← Reviews & Satisfaction
+│   └── 7_Payment_Analysis.jpg          ← Payment Analysis
 │
 └── 📂 csv data/
     ├── olist_customers_dataset.csv
